@@ -1,0 +1,14 @@
+C:\Users\laris\OneDrive\Escritorio\Progra Orientada a Objetos\practica interfaces\Practica-Interfaces\practicainterface\bin\Debug\net10.0\practicainterface.exe
+C:\Users\laris\OneDrive\Escritorio\Progra Orientada a Objetos\practica interfaces\Practica-Interfaces\practicainterface\bin\Debug\net10.0\practicainterface.deps.json
+C:\Users\laris\OneDrive\Escritorio\Progra Orientada a Objetos\practica interfaces\Practica-Interfaces\practicainterface\bin\Debug\net10.0\practicainterface.runtimeconfig.json
+C:\Users\laris\OneDrive\Escritorio\Progra Orientada a Objetos\practica interfaces\Practica-Interfaces\practicainterface\bin\Debug\net10.0\practicainterface.dll
+C:\Users\laris\OneDrive\Escritorio\Progra Orientada a Objetos\practica interfaces\Practica-Interfaces\practicainterface\bin\Debug\net10.0\practicainterface.pdb
+C:\Users\laris\OneDrive\Escritorio\Progra Orientada a Objetos\practica interfaces\Practica-Interfaces\practicainterface\obj\Debug\net10.0\practicainterface.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\laris\OneDrive\Escritorio\Progra Orientada a Objetos\practica interfaces\Practica-Interfaces\practicainterface\obj\Debug\net10.0\practicainterface.AssemblyInfoInputs.cache
+C:\Users\laris\OneDrive\Escritorio\Progra Orientada a Objetos\practica interfaces\Practica-Interfaces\practicainterface\obj\Debug\net10.0\practicainterface.AssemblyInfo.cs
+C:\Users\laris\OneDrive\Escritorio\Progra Orientada a Objetos\practica interfaces\Practica-Interfaces\practicainterface\obj\Debug\net10.0\practicainterface.csproj.CoreCompileInputs.cache
+C:\Users\laris\OneDrive\Escritorio\Progra Orientada a Objetos\practica interfaces\Practica-Interfaces\practicainterface\obj\Debug\net10.0\practicainterface.dll
+C:\Users\laris\OneDrive\Escritorio\Progra Orientada a Objetos\practica interfaces\Practica-Interfaces\practicainterface\obj\Debug\net10.0\refint\practicainterface.dll
+C:\Users\laris\OneDrive\Escritorio\Progra Orientada a Objetos\practica interfaces\Practica-Interfaces\practicainterface\obj\Debug\net10.0\practicainterface.pdb
+C:\Users\laris\OneDrive\Escritorio\Progra Orientada a Objetos\practica interfaces\Practica-Interfaces\practicainterface\obj\Debug\net10.0\practicainterface.genruntimeconfig.cache
+C:\Users\laris\OneDrive\Escritorio\Progra Orientada a Objetos\practica interfaces\Practica-Interfaces\practicainterface\obj\Debug\net10.0\ref\practicainterface.dll
